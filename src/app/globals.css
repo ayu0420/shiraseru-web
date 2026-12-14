@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "react-datepicker/dist/react-datepicker.css";
+
+@keyframes wave {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.animate-wave {
+  animation: wave 8s linear infinite;
+}
+.animate-wave-slow {
+  animation: wave 14s linear infinite;
+}
